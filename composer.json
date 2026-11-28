@@ -21,13 +21,15 @@
       "url": "https://github.com/neotsn/gexf-library"
     }
   ],
-  "require": {},
+  "require": {
+    "php": ">=8.3"
+  },
   "require-dev": {
-    "codeception/codeception": "^4.1",
-    "codeception/module-phpbrowser": "^1.0.0",
-    "codeception/module-asserts": "^1.0.0"
+    "codeception/codeception": "^5.3",
+    "codeception/module-phpbrowser": "^4.1",
+    "codeception/module-asserts": "^3.3"
   },
   "scripts": {
-    "test": "./vendor/bin/codecept run unit"
+    "test": "php -d register_argc_argv=On ./vendor/bin/codecept run unit"
   }
 }
