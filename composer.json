@@ -28,6 +28,6 @@
     "codeception/module-asserts": "^1.0.0"
   },
   "scripts": {
-    "test": "./vendor/bin/codecept run unit"
+    "test": "php -d register_argc_argv=On ./vendor/bin/codecept run unit"
   }
 }
